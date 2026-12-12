@@ -1,0 +1,38 @@
+SUFLERIS 1.2   /   Skaitymas lietuviškai prieš kamerą
+
+Paleidimas
+
+1. Jei atidaryta ankstesnė „Suflerio“ versija, jos lange paspausk ⌘Q. Atidaryk „Sufleris.app“. Jei „macOS“ vėl paprašys leidimo naudoti mikrofoną, pasirink „Allow“.
+2. Programa pasirenka plačiausią ekraną. Viršuje dešinėje spustelėk slankiklių piktogramą, pasirink monitorių ir susiaurink tekstą, kad skaitant kuo mažiau judėtų akys. Jei „iPhone“ yra ne per vidurį, nutempk langą už tuščios viršutinės juostos po objektyvu.
+3. Apačioje kairėje spausk „Keisti tekstą“. Įklijuok scenarijų arba įkelk TXT, MD, RTF ar PDF, kuriame galima pažymėti tekstą. Spausk „Naudoti tekstą“. Paskutinis patvirtintas scenarijus išlieka šiame „Mac“. Mygtukas „Eskizo pavyzdys“ grąžina tris eskizo sakinius į redaktorių.
+4. Dešinėje spausk „Pradėti“. Kai pamatysi „Klausau lietuviškai“ arba „Laukiu balso“, skaityk įprastu tempu. Garsas imamas iš „Mac“ pasirinktos įvesties. Filmuok atskirai „iPhone“. Sufleris kameros nevaldo.
+5. Ryškus žalsvas pabrauktas žodis rodo, ką skaityti toliau. Perskaityti ir būsimi žodžiai lieka prislopinti. Visas scenarijus išlieka pasiekiamas ir po skaitymo. Per pauzę gali dar pasislinkti paskutiniai jau ištarti žodžiai. Eilutės savaime neslenka pagal laikmatį.
+6. Norėdamas pakartoti vietą, ištark kelis jos žodžius iš eilės. Jei žymeklis neatseka, spustelėk norimą žodį. Baigęs spausk „Pauzė“ arba ⌘Q. Net ties 100 % klausymas lieka įjungtas, kad galėtum pakartoti sakinį.
+
+Slinkimas pele
+
+Suk ratuką arba slink dviem pirštais ant jutiklinio kilimėlio. Slinkdamas gali pasiekti ir ankstesnes, ir būsimas eilutes. Rodyklė žymi pasirinktą eilutę. Baigęs slinkti gali spustelėti konkretų žodį. Jei mikrofonas įjungtas, slenkant kalba laikinai nevaldo teksto, o sustojus sekimas tęsiamas nuo pasirinktos vietos. Jei skaitymas pristabdytas, jis savaime neprasideda.
+Apačioje esančia pažangos juosta gali greitai pasiekti tolimą teksto vietą.
+
+Valdymas
+
+Tarpas     Pradėti, pristabdyti arba tęsti. Pauzė išjungia mikrofoną.
+↑ ir ↓     Ankstesnė arba kita eilutė.
+← ir →     Vienu žodžiu atgal arba pirmyn.
+⌘R         Grįžti į teksto pradžią.
+⌘K         Centruoti langą dabartinio ekrano viršuje.
+⌘E         Atidaryti teksto redaktorių.
+⌘,         Keisti raidžių dydį, teksto plotį, ekraną ar kalbos modelį.
+
+Jei žymeklis stringa
+
+Jei kalbant garso indikatorius nejuda, patikrink „System Settings“ → „Sound“ → „Input“ ir „Privacy & Security“ → „Microphone“. Pakeitęs įvestį pristabdyk ir tęsk. Jei indikatorius juda, bet sekimas netikslus, pristabdyk ir nuostatose išjunk „Greitas atpažinimas“. Didesnis modelis gali geriau atpažinti kai kuriuos žodžius, bet reaguoti lėčiau. Prieš filmavimą išbandyk kelis savo sakinius.
+
+Ši versija skirta būtent šiam „Mac“. Ji vietoje naudoja įdiegtas „Homebrew“ bibliotekas „whisper.cpp“ ir „ggml“ bei esamus „Whisper“ modelius. Jų kopijų programoje nėra. Mikrofono garsas apdorojamas atmintyje, neįrašomas į failus ir nesiunčiamas į internetą.
+
+Bandymų ribos
+
+Su penkiomis įrašytomis žmogaus balso frazėmis iš LIEPA garsyno programos žymeklis pasiekė visų penkių frazių pabaigas. Pakartojus paskutinės frazės pradžią perskaitytų žodžių skaičius sumažėjo nuo 31 iki 27. Po paskutinių atpažinimo rezultatų žymeklis per likusią trijų sekundžių tylą nejudėjo. Atpažintame tekste buvo klaidų. Tai mažas bandymas, kuris nematuoja visos lietuvių kalbos atpažinimo tikslumo.
+Garsyno šaltinis – https://huggingface.co/datasets/meldynamics/liepa-tts (train, 17, 23, 28, 15, 10 eilutės).
+
+Su sintetiniu „Ona“ balsu realiuoju laiku perduotas vientisas trijų eskizo sakinių įrašas. Paryškinimas perėjo per visas tris eilutes iš eilės. Antroji buvo aktyvi nuo 3,73 iki 5,85 s šiame bandyme. Garso failai buvo perduoti tiesiai apdorojimo moduliui, be mikrofono. Gyvo balso atpažinimo po pataisymo, akustikos ir žvilgsnio į „iPhone“ objektyvą nepatikrinau.

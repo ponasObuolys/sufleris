@@ -1,0 +1,16 @@
+.DS_Store
+._*
+build/
+.build/
+*.xcuserstate
+xcuserdata/
+.env
+.env.*
+*.bin
+*.f32
+*.wav
+*.aiff
+*.mp4
+*.mov
+*.m4a
+*.log
